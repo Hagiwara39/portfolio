@@ -1,4 +1,6 @@
 // About: 自己紹介セクション
+import profileImg from "../assets/profile.png"
+
 function About() {
   return (
     // section: 内容のまとまり（章）。id="about" はメニューのリンク先の目印
@@ -9,9 +11,8 @@ function About() {
 
       {/* 顔写真と文章を横に並べるための箱 */}
       <div className="about-body">
-        {/* 顔写真用のダミー枠。今は仮の色だけ。あとで写真に入れかえる */}
-        {/* aria-hidden="true": 中身のない飾りなので、読み上げソフトに無視させる */}
-        <div className="about-photo" aria-hidden="true"></div>
+        {/* 顔写真。className="about-photo" で大きさと角の丸みを CSS で決めている */}
+        <img className="about-photo" src={profileImg} alt="村山 朔の顔写真" />
 
         {/* 文章をまとめる箱 */}
         <div className="about-text">

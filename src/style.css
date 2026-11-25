@@ -328,6 +328,8 @@ body.dark .hero {
     aspect-ratio: 4 / 5;
     border-radius: 16px;
     background-color: var(--color-placeholder);
+    /* object-fit: cover; 写真の比率を保ったまま枠いっぱいに広げ、はみ出た部分は切り取る */
+    object-fit: cover;
     /* flex-shrink: 0: 文章が長くても、写真の枠が縮まないようにする */
     flex-shrink: 0;
 }
